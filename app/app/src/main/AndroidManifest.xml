@@ -1,24 +1,21 @@
 
 <?xml version="1.0" encoding="utf-8"?>
 <manifest xmlns:android="http://schemas.android.com/apk/res/android">
-
     <application
-        android:theme="@android:style/Theme.Material.Light.NoActionBar"
         android:label="LEVELX HIS DRIVING"
-        android:usesCleartextTraffic="true"
-        android:screenOrientation="landscape">
+        android:theme="@android:style/Theme.Material.Light.NoActionBar"
+        android:usesCleartextTraffic="true">
 
         <activity
-            android:name=".MainActivity"
+            android:name="com.levelx.hisdriving.MainActivity"
             android:exported="true"
             android:screenOrientation="landscape">
 
             <intent-filter>
-                <action android:name="android.intent.action.MAIN"/>
-                <category android:name="android.intent.category.LAUNCHER"/>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
             </intent-filter>
 
         </activity>
-
     </application>
 </manifest>
